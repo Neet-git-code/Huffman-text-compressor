@@ -1,0 +1,8 @@
+huff
+*.exe
+*.o
+*.out
+*.huf
+*.compressed
+*.decompressed.txt
+.DS_Store
